@@ -1,0 +1,12 @@
+[submodule "file_vec"]
+	path = file_vec
+	url = git@github.com:piohei/file_vec.git
+[submodule "crypto-primitives"]
+	path = crypto-primitives
+	url = git@github.com:piohei/crypto-primitives.git
+[submodule "whir"]
+	path = whir
+	url = git@github.com:piohei/whir.git
+[submodule "ProveKit"]
+	path = ProveKit
+	url = git@github.com:piohei/ProveKit.git
